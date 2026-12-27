@@ -1,29 +1,18 @@
-# Fardin Shariar Orpo
+<img src="banner.svg" alt="Fardin Shariar Orpo. Video editing and software testing shown as tracks on an editing timeline." width="100%">
 
-**Software tester and video editor based in Dhaka, Bangladesh**
+I test web apps with Python and Selenium, and I cut, grade and design videos as **FARDIN.**
 
-I write test cases and automate browser tests for web apps with Python and Selenium. I also edit videos, take photos and design graphics as **FARDIN.**
+### Selected work
 
-Available for QA roles, video editing projects and freelance work.
+**[FlowerAura tests](https://github.com/orpofardin/FlowerAura)**<br>
+Browser tests for a live shopping site, from search to cart. Python, Selenium, Behave.
 
-## Projects
+**[Basha Lagbe?](https://bashalagbe.wuaze.com)**<br>
+Student housing site by a team of three. I worked on the frontend. Laravel, PHP, MySQL.
 
-| Project | What it is | Built with |
-|---|---|---|
-| [FlowerAura tests](https://github.com/orpofardin/FlowerAura) | Browser tests for a live shopping site: homepage, search and cart | Python, Selenium, Behave |
-| [Basha Lagbe?](https://bashalagbe.wuaze.com) | Student housing site made by a team of three. I worked on the frontend. | Laravel, PHP, MySQL |
-| [DIU Lost and Found](https://github.com/orpofardin/lostandfound) | Web app for posting and finding lost items on campus | PHP, MySQL |
+**[DIU Lost and Found](https://github.com/orpofardin/lostandfound)**<br>
+Post and find lost items on campus. PHP, MySQL.
 
-## Skills
+### Work with me
 
-**Testing:** test case design, Selenium, Behave, Playwright, pytest, Locust
-
-**Code:** Python, JavaScript, PHP, HTML, CSS
-
-**Creative:** Premiere Pro, DaVinci Resolve, CapCut, Canva
-
-## Find me
-
-**Portfolio:** [fardin-shariar-orpo.vercel.app](https://fardin-shariar-orpo.vercel.app)
-
-**Instagram:** [@fardinorpo_tf](https://www.instagram.com/fardinorpo_tf)
+Available for QA roles, video editing and freelance work. See my [portfolio](https://fardin-shariar-orpo.vercel.app) or message me on [Instagram](https://www.instagram.com/fardinorpo_tf).
