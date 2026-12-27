@@ -1,10 +1,10 @@
 # Fardin Shariar Orpo
 
-**Software Testing student and video editor from Savar, Dhaka, Bangladesh**
+**Software tester and video editor based in Dhaka, Bangladesh**
 
-I study B.Sc. in Software Engineering at Daffodil International University, specializing in Software Testing. I write test cases and automate browser tests. I also edit videos, take photos and design graphics as **FARDIN.**
+I write test cases and automate browser tests for web apps with Python and Selenium. I also edit videos, take photos and design graphics as **FARDIN.**
 
-Open to QA internships, video editing roles and freelance work.
+Available for QA roles, video editing projects and freelance work.
 
 ## Projects
 
